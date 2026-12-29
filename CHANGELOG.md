@@ -5,7 +5,7 @@ Changelog
 
 ### Changes
 
-* ⚠️ Use 64 bits hashes instead of 32 bits hashes, as now required by Bloom (this is not compatible with Bloom `1.40.0` and below) [[@valeriansaliou](https://github.com/valeriansaliou)].
+* ⚠️ Use 64 bits hashes instead of 32 bits hashes, as now required by Bloom (this is not compatible with Bloom `1.40.0` and below — upgrade to Bloom `v1.41.0`) [[@valeriansaliou](https://github.com/valeriansaliou)].
 * Add support for NodeJS `26` [[@valeriansaliou](https://github.com/valeriansaliou)].
 
 ## 2.0.0 (2026-04-13)
