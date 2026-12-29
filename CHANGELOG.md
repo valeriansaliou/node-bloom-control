@@ -5,13 +5,13 @@ Changelog
 
 ### Changes
 
-* Adapt the hasher to the hash width announced by Bloom upon connecting (64 bits if announced, 32 bits otherwise), which restores compatibility with Bloom `v1.40.0` and below (note: Bloom `v1.41.0` requires 64 bits hashes but does not announce it, therefore it is not compatible with this version) [[@valeriansaliou](https://github.com/valeriansaliou)].
+* Adapt the hasher to the hash width announced by Bloom upon connecting (64 bits if announced, 32 bits otherwise), which restores compatibility with Bloom `v1.40.0` and below (note: Bloom `v1.41.1` requires 64 bits hashes but does not announce it, therefore it is not compatible with this version) [[@valeriansaliou](https://github.com/valeriansaliou)].
 
 ## 2.1.0 (2026-12-29)
 
 ### Changes
 
-* ⚠️ Use 64 bits hashes instead of 32 bits hashes, as now required by Bloom (this is not compatible with Bloom `1.40.0` and below — upgrade to Bloom `v1.41.0`) [[@valeriansaliou](https://github.com/valeriansaliou)].
+* ⚠️ Use 64 bits hashes instead of 32 bits hashes, as now required by Bloom (this is not compatible with Bloom `1.40.0` and below — upgrade to Bloom `v1.41.1`) [[@valeriansaliou](https://github.com/valeriansaliou)].
 * Add support for NodeJS `26` [[@valeriansaliou](https://github.com/valeriansaliou)].
 
 ## 2.0.0 (2026-04-13)
