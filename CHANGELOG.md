@@ -1,6 +1,12 @@
 Changelog
 =========
 
+## 2.1.1 (2026-12-29)
+
+### Changes
+
+* Adapt the hasher to the hash width announced by Bloom upon connecting (64 bits if announced, 32 bits otherwise), which restores compatibility with Bloom `v1.40.0` and below (note: Bloom `v1.41.0` requires 64 bits hashes but does not announce it, therefore it is not compatible with this version) [[@valeriansaliou](https://github.com/valeriansaliou)].
+
 ## 2.1.0 (2026-12-29)
 
 ### Changes
